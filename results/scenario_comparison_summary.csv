@@ -1,0 +1,4 @@
+Scenario,Features_Analyzed,Shifts_Detected,Average_Relationship_Change,Maximum_Relationship_Change
+Gradual Shift,5,1,0.3531038085185977,1.2531599773439233
+Stable,5,1,0.1728230697510407,0.45534417844001396
+Strong Shift,5,3,0.516129123474712,1.6380141198821425
