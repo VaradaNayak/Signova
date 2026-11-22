@@ -1,0 +1,2 @@
+Selected_Threshold_Percentile,Selected_Cooldown_Days,Split_Date,Development_Alert_Cutoff,Matching_Horizon_Days,Minimum_Lead_Days,Selection_Rule,Development_Events,Eligible_Development_Alerts_Before_Cooldown,Warning
+85,21,2023-08-28,2023-06-26,63,1,Maximize development event coverage; then minimize false alerts; then prefer shorter cooldown.,16,46,Cooldown selected using development data only; unseen test data not used.

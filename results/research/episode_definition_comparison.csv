@@ -1,0 +1,5 @@
+Definition,Maximum_Gap_Days,Episode_Count,Warning_Observations,Mean_Duration_Days,Median_Duration_Days,Longest_Duration_Days
+consecutive_rows,,22,266,17.32,7.5,66
+calendar_gap_5d,5.0,21,266,18.29,8.0,66
+calendar_gap_10d,10.0,18,266,22.39,10.5,66
+calendar_gap_21d,21.0,16,266,26.75,18.5,66

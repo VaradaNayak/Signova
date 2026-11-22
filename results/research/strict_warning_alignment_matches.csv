@@ -1,0 +1,6 @@
+Relationship_Warning_ID,Feature,Relationship_Warning_Date,Performance_Event_ID,Performance_Event_Start,Lead_Days,Horizon_Days
+4,Volatility_10,2022-05-25,13,2022-06-02,8,21
+4,Volatility_10,2022-05-25,13,2022-06-02,8,42
+4,Volatility_10,2022-05-25,13,2022-06-02,8,63
+3,Volatility_10,2020-04-27,7,2020-08-04,99,126
+4,Volatility_10,2022-05-25,13,2022-06-02,8,126

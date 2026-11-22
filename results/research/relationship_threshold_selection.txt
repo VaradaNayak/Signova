@@ -1,0 +1,6 @@
+RELATIONSHIP THRESHOLD SELECTION
+Split date: 2023-08-28
+Selected threshold: 0.1
+Evaluation horizon: 63 calendar days
+Maximum warning rate: 0.05
+Selected using development-period event coverage subject to the warning-rate constraint.
