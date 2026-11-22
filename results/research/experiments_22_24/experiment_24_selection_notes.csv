@@ -1,0 +1,2 @@
+Split_Date,Last_Eligible_Development_Alert_Date,Selected_Percentile,Matching_Horizon_Days,Development_Max_Alert_Rate_Per_100,Selection_Rule,Development_Events,Unseen_Test_Events,Development_Observations_Used,Unseen_Test_Observations
+2023-08-28,2023-06-26,85,63,5.0,Selected among thresholds meeting the development alert-rate cap.,16,6,2124,803

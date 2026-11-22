@@ -1,0 +1,11 @@
+Alert_Date,Alert_Type,Event_ID,Event_Start,Lead_Days,Strategy
+2024-06-11,Volatility_P85,17,2024-07-09,28,Selected volatility
+2025-03-21,Volatility_P85,18,2025-04-04,14,Selected volatility
+2025-08-08,Volatility_P85,19,2025-08-22,14,Selected volatility
+2026-06-26,Volatility_P85,20,2026-07-09,13,Selected volatility
+2026-07-31,Volatility_P85,22,2026-07-31,0,Selected volatility
+2024-06-11,Volatility_P85,17,2024-07-09,28,Combined
+2025-03-21,Volatility_P85,18,2025-04-04,14,Combined
+2025-08-08,Volatility_P85,19,2025-08-22,14,Combined
+2026-06-26,Volatility_P85,20,2026-07-09,13,Combined
+2026-07-31,Volatility_P85,22,2026-07-31,0,Combined

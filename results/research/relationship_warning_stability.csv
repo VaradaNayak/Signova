@@ -1,0 +1,6 @@
+Feature,Monitoring_Windows,Warning_Windows,Warning_Rate,Warning_Episodes,Longest_Consecutive_Warning_Windows,Mean_Absolute_Correlation_Change
+Daily_Return,130,0,0.0,0,0,
+Momentum_5,130,0,0.0,0,0,
+Price_to_MA10,130,0,0.0,0,0,
+Volatility_10,130,4,0.03076923076923077,3,2,0.2398647336673871
+Volume_Change,130,0,0.0,0,0,

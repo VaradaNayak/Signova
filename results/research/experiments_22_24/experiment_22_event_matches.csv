@@ -1,0 +1,149 @@
+Alert_Date,Alert_Type,Event_ID,Event_Start,Lead_Days,Strategy,Horizon_Days
+2022-05-25,Relationship,13,2022-06-02,8,Relationship only,21
+2022-05-25,Relationship,13,2022-06-02,8,Relationship only,42
+2022-05-25,Relationship,13,2022-06-02,8,Relationship only,63
+2020-04-27,Relationship,7,2020-08-04,99,Relationship only,126
+2022-05-25,Relationship,13,2022-06-02,8,Relationship only,126
+2018-02-05,Volatility_P67,2,2018-02-16,11,Volatility onset P67,21
+2018-04-19,Volatility_P67,3,2018-05-07,18,Volatility onset P67,21
+2019-06-04,Volatility_P67,5,2019-06-07,3,Volatility onset P67,21
+2020-02-18,Volatility_P67,6,2020-03-09,20,Volatility onset P67,21
+2020-07-23,Volatility_P67,7,2020-08-04,12,Volatility onset P67,21
+2022-01-28,Volatility_P67,11,2022-02-02,5,Volatility onset P67,21
+2022-03-09,Volatility_P67,12,2022-03-30,21,Volatility onset P67,21
+2025-04-03,Volatility_P67,18,2025-04-04,1,Volatility onset P67,21
+2025-08-06,Volatility_P67,19,2025-08-22,16,Volatility onset P67,21
+2026-06-18,Volatility_P67,20,2026-07-09,21,Volatility onset P67,21
+2026-07-15,Volatility_P67,21,2026-07-17,2,Volatility onset P67,21
+2026-07-23,Volatility_P67,22,2026-07-31,8,Volatility onset P67,21
+2016-04-27,Volatility_P67,1,2016-05-25,28,Volatility onset P67,42
+2018-02-05,Volatility_P67,2,2018-02-16,11,Volatility onset P67,42
+2018-03-26,Volatility_P67,3,2018-05-07,42,Volatility onset P67,42
+2018-10-10,Volatility_P67,4,2018-11-20,41,Volatility onset P67,42
+2019-05-01,Volatility_P67,5,2019-06-07,37,Volatility onset P67,42
+2020-01-28,Volatility_P67,6,2020-03-09,41,Volatility onset P67,42
+2020-06-26,Volatility_P67,7,2020-08-04,39,Volatility onset P67,42
+2022-01-28,Volatility_P67,11,2022-02-02,5,Volatility onset P67,42
+2022-02-24,Volatility_P67,12,2022-03-30,34,Volatility onset P67,42
+2022-04-22,Volatility_P67,13,2022-06-02,41,Volatility onset P67,42
+2024-06-11,Volatility_P67,17,2024-07-09,28,Volatility onset P67,42
+2025-03-10,Volatility_P67,18,2025-04-04,25,Volatility onset P67,42
+2025-08-06,Volatility_P67,19,2025-08-22,16,Volatility onset P67,42
+2026-06-09,Volatility_P67,20,2026-07-09,30,Volatility onset P67,42
+2026-06-18,Volatility_P67,21,2026-07-17,29,Volatility onset P67,42
+2026-06-25,Volatility_P67,22,2026-07-31,36,Volatility onset P67,42
+2016-04-27,Volatility_P67,1,2016-05-25,28,Volatility onset P67,63
+2018-02-05,Volatility_P67,2,2018-02-16,11,Volatility onset P67,63
+2018-03-26,Volatility_P67,3,2018-05-07,42,Volatility onset P67,63
+2018-10-10,Volatility_P67,4,2018-11-20,41,Volatility onset P67,63
+2019-05-01,Volatility_P67,5,2019-06-07,37,Volatility onset P67,63
+2020-01-28,Volatility_P67,6,2020-03-09,41,Volatility onset P67,63
+2020-06-11,Volatility_P67,7,2020-08-04,54,Volatility onset P67,63
+2020-07-23,Volatility_P67,8,2020-09-09,48,Volatility onset P67,63
+2020-12-15,Volatility_P67,9,2021-02-03,50,Volatility onset P67,63
+2022-01-28,Volatility_P67,11,2022-02-02,5,Volatility onset P67,63
+2022-02-24,Volatility_P67,12,2022-03-30,34,Volatility onset P67,63
+2022-04-14,Volatility_P67,13,2022-06-02,49,Volatility onset P67,63
+2022-04-22,Volatility_P67,14,2022-06-15,54,Volatility onset P67,63
+2022-09-12,Volatility_P67,16,2022-11-14,63,Volatility onset P67,63
+2024-06-11,Volatility_P67,17,2024-07-09,28,Volatility onset P67,63
+2025-03-10,Volatility_P67,18,2025-04-04,25,Volatility onset P67,63
+2025-08-06,Volatility_P67,19,2025-08-22,16,Volatility onset P67,63
+2026-06-09,Volatility_P67,20,2026-07-09,30,Volatility onset P67,63
+2026-06-18,Volatility_P67,21,2026-07-17,29,Volatility onset P67,63
+2026-06-25,Volatility_P67,22,2026-07-31,36,Volatility onset P67,63
+2016-03-01,Volatility_P67,1,2016-05-25,85,Volatility onset P67,126
+2017-10-27,Volatility_P67,2,2018-02-16,112,Volatility onset P67,126
+2018-02-05,Volatility_P67,3,2018-05-07,91,Volatility onset P67,126
+2018-08-01,Volatility_P67,4,2018-11-20,111,Volatility onset P67,126
+2019-03-22,Volatility_P67,5,2019-06-07,77,Volatility onset P67,126
+2020-01-28,Volatility_P67,6,2020-03-09,41,Volatility onset P67,126
+2020-06-11,Volatility_P67,7,2020-08-04,54,Volatility onset P67,126
+2020-06-26,Volatility_P67,8,2020-09-09,75,Volatility onset P67,126
+2020-10-28,Volatility_P67,9,2021-02-03,98,Volatility onset P67,126
+2020-12-01,Volatility_P67,10,2021-02-18,79,Volatility onset P67,126
+2021-11-30,Volatility_P67,11,2022-02-02,64,Volatility onset P67,126
+2022-01-28,Volatility_P67,12,2022-03-30,61,Volatility onset P67,126
+2022-02-24,Volatility_P67,13,2022-06-02,98,Volatility onset P67,126
+2022-03-07,Volatility_P67,14,2022-06-15,100,Volatility onset P67,126
+2022-03-09,Volatility_P67,15,2022-07-08,121,Volatility onset P67,126
+2022-07-27,Volatility_P67,16,2022-11-14,110,Volatility onset P67,126
+2024-03-27,Volatility_P67,17,2024-07-09,104,Volatility onset P67,126
+2025-01-16,Volatility_P67,18,2025-04-04,78,Volatility onset P67,126
+2025-05-02,Volatility_P67,19,2025-08-22,112,Volatility onset P67,126
+2026-04-21,Volatility_P67,20,2026-07-09,79,Volatility onset P67,126
+2026-05-01,Volatility_P67,21,2026-07-17,77,Volatility onset P67,126
+2026-06-09,Volatility_P67,22,2026-07-31,52,Volatility onset P67,126
+2018-02-05,Volatility_P67,2,2018-02-16,11,Combined union,21
+2018-04-19,Volatility_P67,3,2018-05-07,18,Combined union,21
+2019-06-04,Volatility_P67,5,2019-06-07,3,Combined union,21
+2020-02-18,Volatility_P67,6,2020-03-09,20,Combined union,21
+2020-07-23,Volatility_P67,7,2020-08-04,12,Combined union,21
+2022-01-28,Volatility_P67,11,2022-02-02,5,Combined union,21
+2022-03-09,Volatility_P67,12,2022-03-30,21,Combined union,21
+2022-05-25,Relationship,13,2022-06-02,8,Combined union,21
+2025-04-03,Volatility_P67,18,2025-04-04,1,Combined union,21
+2025-08-06,Volatility_P67,19,2025-08-22,16,Combined union,21
+2026-06-18,Volatility_P67,20,2026-07-09,21,Combined union,21
+2026-07-15,Volatility_P67,21,2026-07-17,2,Combined union,21
+2026-07-23,Volatility_P67,22,2026-07-31,8,Combined union,21
+2016-04-27,Volatility_P67,1,2016-05-25,28,Combined union,42
+2018-02-05,Volatility_P67,2,2018-02-16,11,Combined union,42
+2018-03-26,Volatility_P67,3,2018-05-07,42,Combined union,42
+2018-10-10,Volatility_P67,4,2018-11-20,41,Combined union,42
+2019-05-01,Volatility_P67,5,2019-06-07,37,Combined union,42
+2020-01-28,Volatility_P67,6,2020-03-09,41,Combined union,42
+2020-06-26,Volatility_P67,7,2020-08-04,39,Combined union,42
+2022-01-28,Volatility_P67,11,2022-02-02,5,Combined union,42
+2022-02-24,Volatility_P67,12,2022-03-30,34,Combined union,42
+2022-04-22,Volatility_P67,13,2022-06-02,41,Combined union,42
+2022-05-25,Relationship,14,2022-06-15,21,Combined union,42
+2024-06-11,Volatility_P67,17,2024-07-09,28,Combined union,42
+2025-03-10,Volatility_P67,18,2025-04-04,25,Combined union,42
+2025-08-06,Volatility_P67,19,2025-08-22,16,Combined union,42
+2026-06-09,Volatility_P67,20,2026-07-09,30,Combined union,42
+2026-06-18,Volatility_P67,21,2026-07-17,29,Combined union,42
+2026-06-25,Volatility_P67,22,2026-07-31,36,Combined union,42
+2016-04-27,Volatility_P67,1,2016-05-25,28,Combined union,63
+2018-02-05,Volatility_P67,2,2018-02-16,11,Combined union,63
+2018-03-26,Volatility_P67,3,2018-05-07,42,Combined union,63
+2018-10-10,Volatility_P67,4,2018-11-20,41,Combined union,63
+2019-05-01,Volatility_P67,5,2019-06-07,37,Combined union,63
+2020-01-28,Volatility_P67,6,2020-03-09,41,Combined union,63
+2020-06-11,Volatility_P67,7,2020-08-04,54,Combined union,63
+2020-07-23,Volatility_P67,8,2020-09-09,48,Combined union,63
+2020-12-15,Volatility_P67,9,2021-02-03,50,Combined union,63
+2022-01-28,Volatility_P67,11,2022-02-02,5,Combined union,63
+2022-02-24,Volatility_P67,12,2022-03-30,34,Combined union,63
+2022-04-14,Volatility_P67,13,2022-06-02,49,Combined union,63
+2022-04-22,Volatility_P67,14,2022-06-15,54,Combined union,63
+2022-05-25,Relationship,15,2022-07-08,44,Combined union,63
+2022-09-12,Volatility_P67,16,2022-11-14,63,Combined union,63
+2024-06-11,Volatility_P67,17,2024-07-09,28,Combined union,63
+2025-03-10,Volatility_P67,18,2025-04-04,25,Combined union,63
+2025-08-06,Volatility_P67,19,2025-08-22,16,Combined union,63
+2026-06-09,Volatility_P67,20,2026-07-09,30,Combined union,63
+2026-06-18,Volatility_P67,21,2026-07-17,29,Combined union,63
+2026-06-25,Volatility_P67,22,2026-07-31,36,Combined union,63
+2016-03-01,Volatility_P67,1,2016-05-25,85,Combined union,126
+2017-10-27,Volatility_P67,2,2018-02-16,112,Combined union,126
+2018-02-05,Volatility_P67,3,2018-05-07,91,Combined union,126
+2018-08-01,Volatility_P67,4,2018-11-20,111,Combined union,126
+2019-03-22,Volatility_P67,5,2019-06-07,77,Combined union,126
+2020-01-28,Volatility_P67,6,2020-03-09,41,Combined union,126
+2020-04-27,Relationship,7,2020-08-04,99,Combined union,126
+2020-06-11,Volatility_P67,8,2020-09-09,90,Combined union,126
+2020-10-28,Volatility_P67,9,2021-02-03,98,Combined union,126
+2020-12-01,Volatility_P67,10,2021-02-18,79,Combined union,126
+2021-11-30,Volatility_P67,11,2022-02-02,64,Combined union,126
+2022-01-28,Volatility_P67,12,2022-03-30,61,Combined union,126
+2022-02-24,Volatility_P67,13,2022-06-02,98,Combined union,126
+2022-03-07,Volatility_P67,14,2022-06-15,100,Combined union,126
+2022-03-09,Volatility_P67,15,2022-07-08,121,Combined union,126
+2022-07-27,Volatility_P67,16,2022-11-14,110,Combined union,126
+2024-03-27,Volatility_P67,17,2024-07-09,104,Combined union,126
+2025-01-16,Volatility_P67,18,2025-04-04,78,Combined union,126
+2025-05-02,Volatility_P67,19,2025-08-22,112,Combined union,126
+2026-04-21,Volatility_P67,20,2026-07-09,79,Combined union,126
+2026-05-01,Volatility_P67,21,2026-07-17,77,Combined union,126
+2026-06-09,Volatility_P67,22,2026-07-31,52,Combined union,126

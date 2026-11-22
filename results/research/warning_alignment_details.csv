@@ -1,0 +1,5 @@
+Relationship_Warning_Date,Feature,Correlation_Change,Matched_Performance_Event,Performance_Event_Start,Lead_Days,Within_Horizon
+2018-11-21,Volatility_10,-0.27279222378487206,True,2018-11-23,2,True
+2020-03-26,Volatility_10,-0.21245983118917697,True,2020-03-30,4,True
+2020-04-27,Volatility_10,0.2527008115994519,True,2020-04-27,0,True
+2022-05-25,Volatility_10,-0.2215060680960475,True,2022-06-02,8,True
