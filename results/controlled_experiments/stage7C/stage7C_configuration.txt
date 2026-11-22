@@ -1,0 +1,16 @@
+SIGNOVA Stage 7C — Episode-calibrated relationship-threshold candidate
+Input: Existing Stage 7A V3 controlled datasets (25 datasets)
+Training, feature set, target, Ridge model, relationship score,
+maturity gap, relationship window, performance detector and persistence
+are retained from Stage 7B.
+
+Relationship threshold: smallest threshold yielding zero confirmed
+relationship-alert episodes in the stable calibration score sequence.
+This is the minimum threshold satisfying the zero-calibration-episode
+constraint under the existing PERSISTENCE consecutive-breach rule.
+Performance threshold: unchanged 99th percentile of calibration rolling MAE.
+Persistence: 3 consecutive raw breaches.
+Ground truth is attached only after detector decisions are complete.
+This is a candidate calibration method, not a guaranteed improvement.
+Calibration episode control does not guarantee the same false-alarm rate
+on the unseen evaluation period.

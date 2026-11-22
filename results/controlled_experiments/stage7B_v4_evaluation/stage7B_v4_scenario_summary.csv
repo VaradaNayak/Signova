@@ -1,0 +1,16 @@
+Scenario,Strategy,Total_Episodes,Pre_Change_False_Alarm_Episodes,Preexisting_At_Change_Episodes,New_Post_Change_Episodes,Detection,Detection_Delay,Preexisting_Warning_Lead,Pre_Change_Monitored_Observations,Post_Change_Monitored_Observations,Pre_Change_Alert_Observations,Post_Change_Alert_Observations,False_Alarms_Per_1000_Pre_Change_Observations,Post_Change_Alert_Rate,Nuisance_New_Post_Change_Episodes,Nuisance_Alerts_Per_1000_Post_Change_Observations
+C0_stable,Combined,5.6,5.6,,,,,,743.0,,143.4,,7.537012113055181,,,
+C0_stable,Performance,3.0,3.0,,,,,,743.0,,35.8,,4.037685060565275,,,
+C0_stable,Relationship,3.4,3.4,,,,,,743.0,,123.8,,4.576043068640646,,,
+C1_gradual_weakening,Combined,7.2,1.6,0.2,5.4,1.0,236.2,313.0,446.0,1188.0,103.4,789.0,3.5874439461883405,0.6641414141414141,,
+C1_gradual_weakening,Performance,7.0,1.8,0.0,5.2,0.8,550.0,,446.0,1188.0,19.8,68.8,4.0358744394618835,0.0579124579124579,,
+C1_gradual_weakening,Relationship,6.0,1.0,0.2,4.8,1.0,295.4,313.0,446.0,1188.0,93.8,774.8,2.242152466367713,0.6521885521885522,,
+C2_disappearance,Combined,5.6,1.6,0.2,3.8,1.0,106.8,313.0,446.0,1188.0,103.4,901.6,3.5874439461883405,0.7589225589225589,,
+C2_disappearance,Performance,7.8,1.8,0.0,6.0,1.0,442.0,,446.0,1188.0,19.8,75.0,4.0358744394618835,0.06313131313131312,,
+C2_disappearance,Relationship,4.4,1.0,0.2,3.2,0.8,219.0,313.0,446.0,1188.0,93.8,889.0,2.242152466367713,0.7483164983164984,,
+C3_reversal,Combined,3.4,1.6,0.2,1.6,1.0,50.2,313.0,446.0,1188.0,103.4,1131.6,3.5874439461883405,0.9525252525252526,,
+C3_reversal,Performance,11.8,1.8,0.0,10.0,1.0,91.6,,446.0,1188.0,19.8,142.4,4.0358744394618835,0.11986531986531987,,
+C3_reversal,Relationship,2.4,1.0,0.2,1.2,0.8,67.25,313.0,446.0,1188.0,93.8,1130.8,2.242152466367713,0.951851851851852,,
+C4_nuisance_variation,Combined,8.6,1.6,0.2,6.8,,,,446.0,1188.0,103.4,206.6,3.5874439461883405,0.17390572390572392,6.8,5.723905723905725
+C4_nuisance_variation,Performance,5.4,1.8,0.0,3.6,,,,446.0,1188.0,19.8,45.4,4.0358744394618835,0.038215488215488216,3.6,3.0303030303030303
+C4_nuisance_variation,Relationship,5.6,1.0,0.2,4.4,,,,446.0,1188.0,93.8,180.0,2.242152466367713,0.15151515151515152,4.4,3.7037037037037037

@@ -1,0 +1,11 @@
+SIGNOVA Stage 7D — Strict Episode-Based Evaluation
+Input timeline: C:\Users\Varada Deepak Nayak\Desktop\signova\results\controlled_experiments\stage7D_multimodel\stage7D_detection_timeline.csv
+Episodes are consecutive true alert observations.
+C0: all episodes are stable false alarms.
+C1-C3: pre-change, crossing, and new post-change episodes are separated.
+Only new post-change episodes count as strict detections.
+Crossing episodes are reported as preexisting warnings, not detections.
+C4: new post-change episodes are nuisance alerts, not detections.
+Combined detection invariant: Combined = Relationship OR Performance.
+This evaluator does not modify Stage 7D experiment outputs.
+Interpret results as controlled single-primary-predictor benchmark results.

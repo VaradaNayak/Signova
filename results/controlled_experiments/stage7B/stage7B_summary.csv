@@ -1,0 +1,16 @@
+Scenario,Strategy,Dataset_Count,Detection_Rate,Mean_Detection_Delay,Mean_Total_Alerts,Mean_False_Alerts,Mean_Post_Change_Alert_Rate
+C0_stable,Combined,5,0.0,,143.4,143.4,0.19300134589502022
+C0_stable,Performance_Only,5,0.0,,35.8,35.8,0.04818304172274563
+C0_stable,Relationship_Only,5,0.0,,123.8,123.8,0.16662180349932704
+C1_gradual_weakening,Combined,5,1.0,224.8,892.4,103.4,0.6641414141414141
+C1_gradual_weakening,Performance_Only,5,0.8,550.0,88.6,19.8,0.0579124579124579
+C1_gradual_weakening,Relationship_Only,5,1.0,224.8,868.6,93.8,0.6521885521885522
+C2_disappearance,Combined,5,1.0,98.0,1005.0,103.4,0.7589225589225589
+C2_disappearance,Performance_Only,5,1.0,442.0,94.8,19.8,0.06313131313131312
+C2_disappearance,Relationship_Only,5,1.0,175.2,982.8,93.8,0.7483164983164984
+C3_reversal,Combined,5,1.0,44.6,1235.0,103.4,0.9525252525252526
+C3_reversal,Performance_Only,5,1.0,91.6,162.2,19.8,0.11986531986531987
+C3_reversal,Relationship_Only,5,1.0,53.8,1224.6,93.8,0.951851851851852
+C4_nuisance_variation,Combined,5,0.8,206.0,310.0,103.4,0.17390572390572392
+C4_nuisance_variation,Performance_Only,5,0.6,370.0,65.2,19.8,0.038215488215488216
+C4_nuisance_variation,Relationship_Only,5,0.8,206.75,273.8,93.8,0.15151515151515152
