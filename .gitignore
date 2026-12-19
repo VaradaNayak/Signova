@@ -8,6 +8,13 @@
 __pycache__/
 *.py[cod]
 
+# Local experiment history database
+results/experiment_history.sqlite3*
+
+# Android Gradle state and build outputs
+android/.gradle/
+android/**/build/
+
 # IDE settings
 .vscode/
 
