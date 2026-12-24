@@ -13,8 +13,13 @@ data class DashboardResponse(
     val modelId: String? = null, val overallStatus: String? = null, val warningCount: Int? = null,
     val latestPrediction: Double? = null, val mae: Double? = null, val rmse: Double? = null,
     val r2: Double? = null, val predictors: List<PredictorMonitoring> = emptyList(),
-    val activity: List<ActivityItem> = emptyList(), val updatedAt: String? = null
+    val activity: List<ActivityItem> = emptyList(), val updatedAt: String? = null,
+    val availableModels: List<String> = emptyList(), val availableScenarios: List<ScenarioShort> = emptyList(),
+    val controlledDatasetCount: Int? = null, val researchSummaryCount: Int? = null,
+    val detectionSummaryCount: Int? = null, val falseAlarmSummaryCount: Int? = null,
+    val preChangeFalseAlarmEpisodeCount: Int? = null, val nuisanceEpisodeCount: Int? = null
 )
+data class ScenarioShort(val id: String, val label: String)
 data class RelationshipResponse(val ticker: String? = null, val period: String? = null, val predictors: List<PredictorMonitoring> = emptyList(), val updatedAt: String? = null)
 data class PerformanceResponse(
     val mae: Double? = null, val rmse: Double? = null, val r2: Double? = null,
