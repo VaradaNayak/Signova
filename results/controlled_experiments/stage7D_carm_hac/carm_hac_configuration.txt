@@ -1,0 +1,42 @@
+SIGNOVA CARM — HAC-Aware Multi-Model Controlled Early-Warning Experiment
+
+Input: Stage 7A V3 controlled scenario datasets
+Datasets: 25 (5 scenarios x 5 seeds)
+Models: Ridge, Random Forest, Gradient Boosting
+Model settings are fixed before evaluation; no evaluation-set tuning.
+
+Features: Daily_Return, Momentum_5, Volatility_10, Price_to_MA10, Volume_Change
+Primary relationship predictor: Momentum_5
+Target: Future_Return_5
+Target maturity delay: 5
+Relationship window: 252
+Performance window: 21
+Training fraction of stable period: 0.5
+Calibration endpoint fraction: 0.75
+Calibration quantile: 0.99
+Persistence: 3 consecutive observations
+
+Ridge: standardized NumPy Ridge, alpha=1.0 (same model form as Stage 7B).
+Random Forest parameters: {'n_estimators': 300, 'max_features': 1.0, 'min_samples_leaf': 5, 'random_state': 42, 'n_jobs': -1}
+Gradient Boosting parameters: {'n_estimators': 200, 'learning_rate': 0.03, 'max_depth': 2, 'min_samples_leaf': 5, 'loss': 'huber', 'random_state': 42}
+
+Strict calibration rule:
+Every target in each calibration window must be mature by time t.
+Every row in each calibration window must be at or after train_end.
+Thus performance calibration uses only frozen-model out-of-sample errors.
+Relationship calibration also uses only post-training stable observations.
+
+CARM relationship detector: HAC-standardized rolling slope difference from training baseline.
+Performance detector: frozen model and rolling MAE.
+Combined detector: logical OR of relationship and performance alerts.
+Relationship score: absolute slope difference divided by combined baseline and rolling HAC standard errors.
+HAC max lag: 5; empirical threshold calibrated at the configured stable-period quantile.
+Ground-truth fields are attached only after detector decisions.
+Injected_Signal and Injected_Noise are not detector inputs.
+C4 post-change alerts are nuisance alerts, not successful detections.
+
+Important comparability note:
+Stage 7D uses stricter calibration than original Stage 7B.
+Stage 7D results must not be presented as a direct apples-to-apples
+replication of Stage 7B without disclosing this protocol difference.
+This is a controlled single-primary-predictor benchmark, not live-market proof.

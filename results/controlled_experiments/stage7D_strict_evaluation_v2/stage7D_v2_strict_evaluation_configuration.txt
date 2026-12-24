@@ -1,0 +1,11 @@
+SIGNOVA Stage 7D Strict Evaluation V2
+Input: Stage 7D multi-model detection timeline.
+C0 episodes are stable false alarms.
+C1-C3: only new post-change component episodes count as detections.
+Crossing component episodes are preexisting warnings, not detections.
+C4 new post-change episodes are nuisance alerts, not detections.
+Combined strict detection = Relationship strict detection OR Performance strict detection.
+Combined strict detection delay = earliest detected component delay.
+This component-level OR avoids combined episode-merging artefacts.
+Combined episode counts and alert-observation rates still describe the combined alert stream.
+This evaluator does not modify Stage 7D experiment outputs or V1 evaluation.

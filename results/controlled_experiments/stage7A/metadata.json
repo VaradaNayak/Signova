@@ -1,0 +1,203 @@
+{
+    "project": "SIGNOVA",
+    "stage": "7A",
+    "source": "C:\\Users\\Varada Deepak Nayak\\Desktop\\signova\\data\\expanded_processed\\AAPL_features.csv",
+    "reference_rows": 2970,
+    "features": [
+        "Daily_Return",
+        "Momentum_5",
+        "Volatility_10",
+        "Price_to_MA10",
+        "Volume_Change"
+    ],
+    "target": "Future_Return_5",
+    "primary_feature": "Momentum_5",
+    "block_size": 20,
+    "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+    ],
+    "change_point_fraction": 0.6,
+    "initial_controlled_coefficient": 0.35,
+    "warning": "Synthetic coefficients are experimental settings, not estimated historical AAPL relationships.",
+    "runs": [
+        {
+            "scenario": "C0_stable",
+            "seed": 42,
+            "filename": "C0_stable_seed_42.csv",
+            "rows": 2970,
+            "change_point": 1782
+        },
+        {
+            "scenario": "C0_stable",
+            "seed": 43,
+            "filename": "C0_stable_seed_43.csv",
+            "rows": 2970,
+            "change_point": 1782
+        },
+        {
+            "scenario": "C0_stable",
+            "seed": 44,
+            "filename": "C0_stable_seed_44.csv",
+            "rows": 2970,
+            "change_point": 1782
+        },
+        {
+            "scenario": "C0_stable",
+            "seed": 45,
+            "filename": "C0_stable_seed_45.csv",
+            "rows": 2970,
+            "change_point": 1782
+        },
+        {
+            "scenario": "C0_stable",
+            "seed": 46,
+            "filename": "C0_stable_seed_46.csv",
+            "rows": 2970,
+            "change_point": 1782
+        },
+        {
+            "scenario": "C1_gradual_weakening",
+            "seed": 42,
+            "filename": "C1_gradual_weakening_seed_42.csv",
+            "rows": 2970,
+            "change_point": 1782
+        },
+        {
+            "scenario": "C1_gradual_weakening",
+            "seed": 43,
+            "filename": "C1_gradual_weakening_seed_43.csv",
+            "rows": 2970,
+            "change_point": 1782
+        },
+        {
+            "scenario": "C1_gradual_weakening",
+            "seed": 44,
+            "filename": "C1_gradual_weakening_seed_44.csv",
+            "rows": 2970,
+            "change_point": 1782
+        },
+        {
+            "scenario": "C1_gradual_weakening",
+            "seed": 45,
+            "filename": "C1_gradual_weakening_seed_45.csv",
+            "rows": 2970,
+            "change_point": 1782
+        },
+        {
+            "scenario": "C1_gradual_weakening",
+            "seed": 46,
+            "filename": "C1_gradual_weakening_seed_46.csv",
+            "rows": 2970,
+            "change_point": 1782
+        },
+        {
+            "scenario": "C2_disappearance",
+            "seed": 42,
+            "filename": "C2_disappearance_seed_42.csv",
+            "rows": 2970,
+            "change_point": 1782
+        },
+        {
+            "scenario": "C2_disappearance",
+            "seed": 43,
+            "filename": "C2_disappearance_seed_43.csv",
+            "rows": 2970,
+            "change_point": 1782
+        },
+        {
+            "scenario": "C2_disappearance",
+            "seed": 44,
+            "filename": "C2_disappearance_seed_44.csv",
+            "rows": 2970,
+            "change_point": 1782
+        },
+        {
+            "scenario": "C2_disappearance",
+            "seed": 45,
+            "filename": "C2_disappearance_seed_45.csv",
+            "rows": 2970,
+            "change_point": 1782
+        },
+        {
+            "scenario": "C2_disappearance",
+            "seed": 46,
+            "filename": "C2_disappearance_seed_46.csv",
+            "rows": 2970,
+            "change_point": 1782
+        },
+        {
+            "scenario": "C3_reversal",
+            "seed": 42,
+            "filename": "C3_reversal_seed_42.csv",
+            "rows": 2970,
+            "change_point": 1782
+        },
+        {
+            "scenario": "C3_reversal",
+            "seed": 43,
+            "filename": "C3_reversal_seed_43.csv",
+            "rows": 2970,
+            "change_point": 1782
+        },
+        {
+            "scenario": "C3_reversal",
+            "seed": 44,
+            "filename": "C3_reversal_seed_44.csv",
+            "rows": 2970,
+            "change_point": 1782
+        },
+        {
+            "scenario": "C3_reversal",
+            "seed": 45,
+            "filename": "C3_reversal_seed_45.csv",
+            "rows": 2970,
+            "change_point": 1782
+        },
+        {
+            "scenario": "C3_reversal",
+            "seed": 46,
+            "filename": "C3_reversal_seed_46.csv",
+            "rows": 2970,
+            "change_point": 1782
+        },
+        {
+            "scenario": "C4_nuisance_variation",
+            "seed": 42,
+            "filename": "C4_nuisance_variation_seed_42.csv",
+            "rows": 2970,
+            "change_point": 1782
+        },
+        {
+            "scenario": "C4_nuisance_variation",
+            "seed": 43,
+            "filename": "C4_nuisance_variation_seed_43.csv",
+            "rows": 2970,
+            "change_point": 1782
+        },
+        {
+            "scenario": "C4_nuisance_variation",
+            "seed": 44,
+            "filename": "C4_nuisance_variation_seed_44.csv",
+            "rows": 2970,
+            "change_point": 1782
+        },
+        {
+            "scenario": "C4_nuisance_variation",
+            "seed": 45,
+            "filename": "C4_nuisance_variation_seed_45.csv",
+            "rows": 2970,
+            "change_point": 1782
+        },
+        {
+            "scenario": "C4_nuisance_variation",
+            "seed": 46,
+            "filename": "C4_nuisance_variation_seed_46.csv",
+            "rows": 2970,
+            "change_point": 1782
+        }
+    ]
+}

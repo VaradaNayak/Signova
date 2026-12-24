@@ -1,0 +1,29 @@
+SIGNOVA Stage 7B — Controlled Early-Warning Evaluation
+
+Input: Stage 7A V3 controlled scenario datasets
+Datasets: 25 (5 scenarios x 5 seeds)
+Observations per dataset: 2970
+
+Primary predictor: Momentum_5
+Target: Future_Return_5
+Target maturity delay: 5 observations
+Relationship window: 252
+Performance window: 21
+Training fraction of stable period: 0.5
+Calibration endpoint fraction: 0.75
+Calibration quantile: 0.99
+Persistence: 3 consecutive observations
+Ridge alpha: 1.0
+
+Relationship detector: rolling univariate regression slope
+Performance detector: frozen ridge model and rolling MAE
+Combined detector: logical union of both alerts
+
+Ground-truth columns are excluded from detector inputs.
+Ground truth is used only for evaluation.
+Injected_Signal and Injected_Noise are not detector inputs.
+Calibration uses stable observations only.
+No existing Stage 7A or historical research outputs are overwritten.
+
+Important: This is a controlled single-primary-predictor benchmark.
+It is not yet evidence of live-market early-warning performance.

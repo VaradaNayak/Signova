@@ -1,0 +1,35 @@
+{
+  "project": "SIGNOVA",
+  "prototype_version": "0.1.0",
+  "ticker": "AAPL",
+  "rows": 2970,
+  "date_start": "2015-01-16",
+  "date_end": "2026-11-06",
+  "features": [
+    "Daily_Return",
+    "Momentum_5",
+    "Volatility_10",
+    "Price_to_MA10",
+    "Volume_Change"
+  ],
+  "target": "Future_Return_5",
+  "settings": {
+    "initial_train_size": 1000,
+    "purge_gap_trading_days": 5,
+    "refit_interval_trading_days": 63,
+    "rolling_mae_window": 21,
+    "performance_threshold_multiplier": 1.5,
+    "relationship_window": 252,
+    "relationship_step": 21,
+    "relationship_change_threshold": 0.2,
+    "volatility_percentile": 0.85,
+    "volatility_minimum_history": 252,
+    "alert_cooldown_calendar_days": 7
+  },
+  "notes": [
+    "Historical research prototype; not a live market-data service or investment recommendation.",
+    "Random Forest uses 50 trees and a 63-observation refit cadence for practical prototype runtime; original model comparison used 300 trees.",
+    "Five-observation target maturity is represented in availability-date columns.",
+    "The last five rows cannot have an observed five-day forward target in a live feed; this CSV contains only labeled historical rows."
+  ]
+}

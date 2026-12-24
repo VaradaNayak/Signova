@@ -1,4 +1,5 @@
-# Virtual environment
+
+# Python virtual environment
 .venv/
 
 # Environment variables and API keys
@@ -8,28 +9,25 @@
 __pycache__/
 *.py[cod]
 
-# IDE settings
+# Local experiment history database
+results/experiment_history.sqlite3*
+
+# VS Code
 .vscode/
 
-# Optional: system files
-.DS_Store
-# Android Studio
+# Android Studio and IntelliJ settings
+.idea/
+**/.idea/
 *.iml
-.gradle/
 local.properties
-.idea/caches/
-.idea/libraries/
-.idea/modules.xml
-.idea/workspace.xml
-.idea/navEditor.xml
-.idea/assetWizardSettings.xml
 
-# Android build files
+# Android Gradle state and build outputs
+.gradle/
+android/.gradle/
 **/build/
 captures/
 .externalNativeBuild/
 .cxx/
 
-
-# Android Studio project settings
-.idea/
+# System files
+.DS_Store

@@ -1,0 +1,16 @@
+Scenario,Seed,Relationship_Detection,Performance_Detection,Combined_Detection,Invariant_Passed
+C1_gradual_weakening,42,1,1,1,True
+C1_gradual_weakening,43,1,1,1,True
+C1_gradual_weakening,44,1,0,1,True
+C1_gradual_weakening,45,1,1,1,True
+C1_gradual_weakening,46,1,1,1,True
+C2_disappearance,42,1,1,1,True
+C2_disappearance,43,0,1,1,True
+C2_disappearance,44,1,1,1,True
+C2_disappearance,45,1,1,1,True
+C2_disappearance,46,1,1,1,True
+C3_reversal,42,1,1,1,True
+C3_reversal,43,0,1,1,True
+C3_reversal,44,1,1,1,True
+C3_reversal,45,1,1,1,True
+C3_reversal,46,1,1,1,True

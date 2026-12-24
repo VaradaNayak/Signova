@@ -1,0 +1,5 @@
+Threshold_Percentile,Cooldown_Days,Alerts,Primary_Detections,Redundant_Alerts,False_Alerts,Primary_Detection_Ratio,Event_Coverage,Events_Detected,Total_Events,Mean_Primary_Lead_Days,Split_Date,Last_Eligible_Alert_Date,Raw_Development_Alerts,Suppressed_Alerts,Selected
+85,0,46,15,16,15,0.32608695652173914,0.9375,15,16,29.266666666666666,2023-08-28,2023-06-26,46,0,False
+85,7,41,15,12,14,0.36585365853658536,0.9375,15,16,29.266666666666666,2023-08-28,2023-06-26,46,5,False
+85,14,37,15,8,14,0.40540540540540543,0.9375,15,16,29.266666666666666,2023-08-28,2023-06-26,46,9,False
+85,21,32,15,6,11,0.46875,0.9375,15,16,29.266666666666666,2023-08-28,2023-06-26,46,14,True
